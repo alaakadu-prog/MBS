@@ -1,0 +1,41 @@
+body {
+    font-family: Tahoma;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+}
+
+nav {
+    background-color: #0a3d62;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h1 {
+    color: #0a3d62;
+}
+
+p {
+    width: 80%;
+    margin: auto;
+    font-size: 18px;
+}
+
+img {
+    margin: 15px;
+    border-radius: 10px;
+}
+
+form {
+    background-color: white;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
